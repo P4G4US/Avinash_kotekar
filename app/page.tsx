@@ -9,6 +9,7 @@ import {
   type CSSProperties,
   type ReactNode,
 } from "react";
+import { archiveSections, type ArchiveSection } from "@/lib/portfolio-archive";
 import {
   Sheet,
   SheetClose,
@@ -20,11 +21,12 @@ import {
 
 const logo = "https://avinashkotekar.com/wp-content/uploads/2021/07/LOGO.png";
 
-type Category = "All" | "Hospitality" | "Food & Beverage" | "Architecture" | "Product & Jewellery" | "People & Lifestyle" | "Campaigns & Media";
-type PhotoCategory = Exclude<Category, "All">;
+type PhotoCategory = ArchiveSection;
+type Category = "All" | PhotoCategory;
 
 const photographs: Array<{
   src: string;
+  thumb?: string;
   alt: string;
   label: string;
   categories: PhotoCategory[];
@@ -32,20 +34,20 @@ const photographs: Array<{
   {
     src: sitePath("/portfolio/slider/hyatt.jpg"),
     alt: "A plated dish and wine at Hyatt",
-    label: "Food & Beverage",
-    categories: ["Food & Beverage", "Hospitality"],
+    label: "F&B",
+    categories: ["F&B", "Hospitality"],
   },
   {
     src: sitePath("/portfolio/slider/jewellery.jpg"),
     alt: "Sapphire jewellery worn with a warm studio backdrop",
     label: "Jewellery",
-    categories: ["Product & Jewellery"],
+    categories: ["Jewellery"],
   },
   {
     src: sitePath("/portfolio/slider/chef.jpg"),
     alt: "Chef in a white uniform against a dark background",
     label: "Portrait",
-    categories: ["People & Lifestyle", "Food & Beverage"],
+    categories: ["F&B", "Lifestyle"],
   },
   {
     src: sitePath("/portfolio/slider/park-hyatt.jpg"),
@@ -57,13 +59,13 @@ const photographs: Array<{
     src: sitePath("/portfolio/slider/skinvest.jpg"),
     alt: "Skincare products beside a pool",
     label: "Product",
-    categories: ["Product & Jewellery", "People & Lifestyle"],
+    categories: ["Product"],
   },
   {
     src: sitePath("/portfolio/slider/lifestyle-kid.jpg"),
     alt: "Woman enjoying a cocktail in warm light",
     label: "Lifestyle",
-    categories: ["People & Lifestyle", "Hospitality"],
+    categories: ["Lifestyle"],
   },
   {
     src: sitePath("/portfolio/slider/interior.jpg"),
@@ -74,37 +76,37 @@ const photographs: Array<{
   {
     src: sitePath("/portfolio/slider/health-care.jpg"),
     alt: "Scenes of healthcare professionals and emergency care",
-    label: "Healthcare",
-    categories: ["Campaigns & Media"],
+    label: "Health Care",
+    categories: ["Health Care"],
   },
   {
     src: sitePath("/portfolio/slider/industry.jpg"),
     alt: "Industrial components arranged for a product photograph",
     label: "Product",
-    categories: ["Product & Jewellery"],
+    categories: ["Product"],
   },
   {
     src: sitePath("/portfolio/slider/homepage-slider.jpg"),
     alt: "A warmly lit restaurant interior",
     label: "Hospitality",
-    categories: ["Hospitality", "Architecture"],
+    categories: ["Hospitality"],
   },
-  { src: sitePath("/portfolio/categories/food.webp"), alt: "Food and drink campaign photograph", label: "Food & Beverage", categories: ["Food & Beverage"] },
+  { src: sitePath("/portfolio/categories/food.webp"), alt: "Food and drink campaign photograph", label: "F&B", categories: ["F&B"] },
   { src: sitePath("/portfolio/categories/architecture.webp"), alt: "A contemporary bedroom interior", label: "Architecture", categories: ["Architecture"] },
-  { src: sitePath("/portfolio/categories/jewellery-detail.webp"), alt: "Diamond jewellery against a dark textured background", label: "Jewellery", categories: ["Product & Jewellery"] },
-  { src: sitePath("/portfolio/categories/portrait.webp"), alt: "Portrait of a woman framed by leaves", label: "Portrait", categories: ["People & Lifestyle"] },
-  { src: sitePath("/portfolio/categories/healthcare.webp"), alt: "Healthcare campaign artwork", label: "Healthcare", categories: ["Campaigns & Media"] },
-  { src: sitePath("/portfolio/campaigns/multi-intel.webp"), alt: "Dancer in the Multi Intel campaign", label: "Multi Intel", categories: ["Campaigns & Media"] },
-  { src: sitePath("/portfolio/campaigns/beyond-classroom.webp"), alt: "Beyond Classroom campaign imagery", label: "Beyond Classroom", categories: ["Campaigns & Media"] },
-  { src: sitePath("/portfolio/campaigns/m2bb.webp"), alt: "M2BB campaign artwork", label: "M2BB", categories: ["Campaigns & Media"] },
-  { src: sitePath("/portfolio/campaigns/sunset.webp"), alt: "Figure silhouetted against a sunset", label: "Sunset", categories: ["Campaigns & Media"] },
-  { src: sitePath("/portfolio/prints/print-1.webp"), alt: "Packaged product photographed for print", label: "Print Work", categories: ["Campaigns & Media", "Product & Jewellery"] },
-  { src: sitePath("/portfolio/prints/print-2.webp"), alt: "Food packaging photographed for print", label: "Print Work", categories: ["Campaigns & Media", "Food & Beverage"] },
-  { src: sitePath("/portfolio/prints/print-3.webp"), alt: "Snack packaging campaign artwork", label: "Print Work", categories: ["Campaigns & Media", "Food & Beverage"] },
-  { src: sitePath("/portfolio/categories/corporate-portrait.webp"), alt: "Professional portrait of a woman in a white jacket", label: "Corporate Portrait", categories: ["People & Lifestyle"] },
+  { src: sitePath("/portfolio/categories/jewellery-detail.webp"), alt: "Diamond jewellery against a dark textured background", label: "Jewellery", categories: ["Jewellery"] },
+  { src: sitePath("/portfolio/categories/portrait.webp"), alt: "Portrait of a woman framed by leaves", label: "Portrait", categories: ["Lifestyle"] },
+  { src: sitePath("/portfolio/categories/healthcare.webp"), alt: "Healthcare campaign artwork", label: "Health Care", categories: ["Health Care"] },
+  { src: sitePath("/portfolio/campaigns/multi-intel.webp"), alt: "Dancer in the Multi Intel campaign", label: "Multi Intel", categories: ["Campaign"] },
+  { src: sitePath("/portfolio/campaigns/beyond-classroom.webp"), alt: "Beyond Classroom campaign imagery", label: "Beyond Classroom", categories: ["Campaign"] },
+  { src: sitePath("/portfolio/campaigns/m2bb.webp"), alt: "M2BB campaign artwork", label: "M2BB", categories: ["Campaign"] },
+  { src: sitePath("/portfolio/campaigns/sunset.webp"), alt: "Figure silhouetted against a sunset", label: "Sunset", categories: ["Campaign"] },
+  { src: sitePath("/portfolio/prints/print-1.webp"), alt: "Packaged product photographed for print", label: "Prints", categories: ["Prints"] },
+  { src: sitePath("/portfolio/prints/print-2.webp"), alt: "Food packaging photographed for print", label: "Prints", categories: ["Prints"] },
+  { src: sitePath("/portfolio/prints/print-3.webp"), alt: "Snack packaging campaign artwork", label: "Prints", categories: ["Prints"] },
+  { src: sitePath("/portfolio/categories/corporate-portrait.webp"), alt: "Professional portrait of a woman in a white jacket", label: "Corporate Portrait", categories: ["Corporate Portrait"] },
   { src: sitePath("/portfolio/categories/new-work.webp"), alt: "People outside a tropical resort building", label: "New Work", categories: ["Hospitality"] },
-  { src: sitePath("/portfolio/categories/iphone.webp"), alt: "Food photographed on an iPhone", label: "Shot on iPhone", categories: ["Food & Beverage"] },
-  { src: sitePath("/portfolio/categories/yoga.webp"), alt: "Yoga practitioner balancing outdoors", label: "Yoga", categories: ["People & Lifestyle"] },
+  { src: sitePath("/portfolio/categories/iphone.webp"), alt: "Food photographed on an iPhone", label: "Shot on iPhone", categories: ["F&B"] },
+  { src: sitePath("/portfolio/categories/yoga.webp"), alt: "Yoga practitioner balancing outdoors", label: "Yoga", categories: ["Lifestyle"] },
 ];
 type Photograph = (typeof photographs)[number];
 
@@ -116,47 +118,46 @@ const campaigns = [
     ...photographs[15], title: "Multi Intel",
     purpose: "Show that a child's abilities extend across academics, sport, music, dance and other disciplines.",
     outcome: "A series of finished campaign visuals presenting students in different roles, created for Dhruv Global School's wider education campaign across outdoor and institutional media.",
-    folder: "https://drive.google.com/drive/folders/1Jp1ARlZqdNB1EPskJBCIKoQJt5nnJYkD",
     images: [photographs[15].src, sitePath("/portfolio/campaigns/multi-intel/music.webp"), sitePath("/portfolio/campaigns/multi-intel/running.webp"), sitePath("/portfolio/campaigns/multi-intel/yoga.webp")],
   },
   {
     ...photographs[16], title: "Beyond Classroom",
     purpose: "Communicate education beyond conventional academics through imagination, exploration and holistic development.",
     outcome: "A campaign image and a collection of short films depicting children learning and exploring beyond the classroom, developed as part of the Dhruv Global School campaign.",
-    folder: "https://drive.google.com/drive/folders/1aerM5sZ5pbkmTsUPCF8YvLl_fb-bKSOD",
     images: [photographs[16].src],
   },
   {
     ...photographs[17], title: "M2BB",
     purpose: "Build a visual series around people, books and the natural world.",
-    outcome: "The final project folder contains eight finished compositions, including portraits and scenes featuring the sea, trees and earth imagery.",
-    folder: "https://drive.google.com/drive/folders/1W4eWOolGuFnyjJ0FrQma899CwYxdTLDw",
+    outcome: "Eight finished compositions, including portraits and scenes featuring the sea, trees and earth imagery.",
     images: [photographs[17].src, sitePath("/portfolio/campaigns/m2bb/sea.webp"), sitePath("/portfolio/campaigns/m2bb/tree.webp"), sitePath("/portfolio/campaigns/m2bb/globe.webp"), sitePath("/portfolio/campaigns/m2bb/book.webp"), sitePath("/portfolio/campaigns/m2bb/portrait.webp"), sitePath("/portfolio/campaigns/m2bb/barren.webp"), sitePath("/portfolio/campaigns/m2bb/hand-earth.webp")],
   },
   {
     ...photographs[18], title: "Sunset",
     purpose: "Explore warm evening light and silhouetted figures through a connected photographic series.",
-    outcome: "Eight selected photographs in the campaign folder form a consistent sunset-led visual story.",
-    folder: "https://drive.google.com/drive/folders/1HzIsdVLWK7II8PbIvBxD_8YwSYDlaxWr",
+    outcome: "Eight selected photographs form a consistent sunset-led visual story.",
     images: [photographs[18].src, sitePath("/portfolio/campaigns/sunset/mg-7717.webp"), sitePath("/portfolio/campaigns/sunset/mg-7674.webp"), sitePath("/portfolio/campaigns/sunset/mg-7649.webp"), sitePath("/portfolio/campaigns/sunset/2.webp"), sitePath("/portfolio/campaigns/sunset/3.webp"), sitePath("/portfolio/campaigns/sunset/4.webp"), sitePath("/portfolio/campaigns/sunset/6.webp")],
   },
 ];
 
-const videos = [
-  { src: sitePath("/portfolio/video/agua-5.mp4"), title: "Agua 5" },
-  { src: sitePath("/portfolio/video/westin-goa.mp4"), title: "Westin Goa" },
-];
-
+// Every photo and film from the Drive folders, grouped by section (see lib/portfolio-archive.ts).
+const archivePhotos: Photograph[] = archiveSections.flatMap((section) =>
+  section.images.map((image) => ({
+    src: sitePath(image.src),
+    thumb: sitePath(image.thumb),
+    alt: image.alt,
+    label: image.label,
+    categories: [section.name],
+  })),
+);
+const archiveVideos = archiveSections.flatMap((section) =>
+  section.videos.map((video) => ({ ...video, src: sitePath(video.src), section: section.name })),
+);
 const categoryDescriptions: Record<Category, string> = {
-  All: "Photography and moving-image work across every category.",
-  Hospitality: "Restaurants, spaces and the details that shape a guest experience.",
-  "Food & Beverage": "Food, drink and the people behind the table.",
-  Architecture: "Interiors and built spaces photographed through light and form.",
-  "Product & Jewellery": "Product details, industrial objects and jewellery photography.",
-  "People & Lifestyle": "Portraits, movement and people in lived settings.",
-  "Campaigns & Media": "Campaign imagery, print work and moving-image projects.",
+  All: "Photography and moving-image work across every section.",
+  ...(Object.fromEntries(archiveSections.map((section) => [section.name, section.description])) as Record<PhotoCategory, string>),
 };
-const workCategories = Object.keys(categoryDescriptions).filter((category) => category !== "All") as PhotoCategory[];
+const workCategories = archiveSections.map((section) => section.name);
 
 const navItems = ["About", "Clients", "Campaign", "Thoughts", "Sale", "Testimonials", "Contact"];
 
@@ -251,12 +252,19 @@ export default function Home() {
   const [lightboxPhoto, setLightboxPhoto] = useState<Photograph | null>(null);
   const [activePrint, setActivePrint] = useState<(typeof prints)[number] | null>(null);
 
+  // The hero strip keeps the hand-picked set; a chosen section shows its first archive images.
+  const curatedInSection = activeCategory === "All" ? [] : photographs.filter((photo) => photo.categories.includes(activeCategory));
+  const archiveInSection = activeCategory === "All" ? [] : archivePhotos.filter((photo) => photo.categories.includes(activeCategory)).slice(0, 14);
   const selectedPhotos = activeCategory === "All"
     ? photographs
-    : photographs.filter((photo) => photo.categories.includes(activeCategory));
+    : curatedInSection.length + archiveInSection.length > 0 ? [...curatedInSection, ...archiveInSection] : photographs;
+  // Section views show exactly what is in the matching section.
   const categoryPhotos = categoryView === null ? [] : categoryView === "All"
-    ? photographs
-    : photographs.filter((photo) => photo.categories.includes(categoryView));
+    ? archivePhotos
+    : archivePhotos.filter((photo) => photo.categories.includes(categoryView));
+  const categoryVideos = categoryView === null ? [] : categoryView === "All"
+    ? archiveVideos
+    : archiveVideos.filter((video) => video.section === categoryView);
   const displayedPhoto = featuredPhoto && categoryPhotos.includes(featuredPhoto) ? featuredPhoto : categoryPhotos[0];
   const marqueeTop = activeCategory === "All" ? galleryTop : selectedPhotos;
   const marqueeBottom = activeCategory === "All" ? galleryBottom : [...selectedPhotos].reverse();
@@ -264,11 +272,11 @@ export default function Home() {
   const openCategory = (category: Category, photo?: Photograph) => {
     setActiveCategory(category);
     setCategoryView(category);
-    setFeaturedPhoto(photo ?? (category === "All" ? photographs[0] : photographs.find((item) => item.categories.includes(category))) ?? null);
+    setFeaturedPhoto(photo ?? null);
     setLightboxPhoto(null);
   };
 
-  const openCategoryForPhoto = (photo: Photograph) => openCategory(photo.categories[0], photo);
+  const openCategoryForPhoto = (photo: Photograph) => openCategory(photo.categories[0], archivePhotos.includes(photo) ? photo : undefined);
   const closeCategoryView = () => { setLightboxPhoto(null); setCategoryView(null); };
   const moveLightbox = (direction: number) => {
     if (!lightboxPhoto || categoryPhotos.length < 2) return;
@@ -430,10 +438,10 @@ export default function Home() {
                 }}
                 aria-label={`View ${photo.label} and more in ${photo.categories[0]}`}
               >
-                <img src={photo.src} alt={index < photographs.length ? photo.alt : ""} />
+                <img src={photo.thumb ?? photo.src} alt={index < marqueeTop.length ? photo.alt : ""} />
                 <figcaption>
                   <span>{photo.label}</span>
-                  <small>AK · {String((index % photographs.length) + 1).padStart(2, "0")}</small>
+                  <small>AK · {String((index % marqueeTop.length) + 1).padStart(2, "0")}</small>
                 </figcaption>
               </figure>
             ))}
@@ -441,10 +449,10 @@ export default function Home() {
           <div className="marquee-row marquee-reverse" aria-hidden="true">
             {[...marqueeBottom, ...marqueeBottom].map((photo, index) => (
               <figure className="moving-frame" key={`reverse-${index}`}>
-                <img src={photo.src} alt="" />
+                <img src={photo.thumb ?? photo.src} alt="" />
                 <figcaption>
                   <span>{photo.label}</span>
-                  <small>AK · {String((index % photographs.length) + 1).padStart(2, "0")}</small>
+                  <small>AK · {String((index % marqueeTop.length) + 1).padStart(2, "0")}</small>
                 </figcaption>
               </figure>
             ))}
@@ -470,7 +478,7 @@ export default function Home() {
           <div className="category-view-panel">
             <div className="category-view-header">
               <div>
-                <p className="eyebrow">Category archive · {categoryPhotos.length} images{categoryView === "All" || categoryView === "Campaigns & Media" ? ` · ${videos.length} films` : ""}</p>
+                <p className="eyebrow">Category archive{categoryPhotos.length > 0 ? ` · ${categoryPhotos.length} images` : ""}{categoryVideos.length > 0 ? ` · ${categoryVideos.length} films` : ""}</p>
                 <h2 id="category-view-title">{categoryView === "All" ? "All work" : categoryView}<em>.</em></h2>
                 <p>{categoryDescriptions[categoryView]}</p>
               </div>
@@ -481,22 +489,21 @@ export default function Home() {
             {displayedPhoto && (
               <button className="category-featured" type="button" onClick={() => setLightboxPhoto(displayedPhoto)} aria-label={`View ${displayedPhoto.label} image full size`}>
                 <img src={displayedPhoto.src} alt={displayedPhoto.alt} />
-                <span>{displayedPhoto.label} <small>View full size ↗</small></span>
+
               </button>
             )}
             <div className="category-view-grid">
               {categoryPhotos.map((photo, index) => (
                 <button className={displayedPhoto === photo ? "active" : ""} type="button" key={`${photo.src}-${index}`} onClick={() => { setFeaturedPhoto(photo); setLightboxPhoto(photo); }} aria-label={`View ${photo.label} image full size`}>
-                  <img src={photo.src} alt={photo.alt} />
-                  <span>{photo.label}</span>
+                  <img src={photo.thumb ?? photo.src} alt={photo.alt} loading="lazy" decoding="async" />
                 </button>
               ))}
             </div>
-            {(categoryView === "All" || categoryView === "Campaigns & Media") && (
+            {categoryVideos.length > 0 && (
               <div className="category-video-section">
                 <h3>Moving image</h3>
                 <div className="category-video-grid">
-                  {videos.map((video) => (
+                  {categoryVideos.map((video) => (
                     <figure key={video.src}>
                       <video src={video.src} controls preload="metadata" playsInline aria-label={video.title} />
                       <figcaption>{video.title}</figcaption>
@@ -513,7 +520,7 @@ export default function Home() {
               {categoryPhotos.length > 1 && <button className="photo-lightbox-arrow photo-lightbox-prev" type="button" onClick={() => moveLightbox(-1)} aria-label="Previous image">←</button>}
               <img src={lightboxPhoto.src} alt={lightboxPhoto.alt} />
               {categoryPhotos.length > 1 && <button className="photo-lightbox-arrow photo-lightbox-next" type="button" onClick={() => moveLightbox(1)} aria-label="Next image">→</button>}
-              <p>{lightboxPhoto.label} · {categoryPhotos.indexOf(lightboxPhoto) + 1} / {categoryPhotos.length}</p>
+              <p>{categoryPhotos.indexOf(lightboxPhoto) + 1} / {categoryPhotos.length}</p>
             </div>
           )}
         </div>
@@ -569,7 +576,8 @@ export default function Home() {
 
               return (
                 <button
-                  className={`campaign-card ${offset === 0 ? "is-active" : ""}`}
+                  className={`campaign-card ${offset === 0 ? "is-active" : ""} ${Math.abs(offset) > 1 ? "is-far" : ""}`}
+                  tabIndex={Math.abs(offset) > 1 ? -1 : undefined}
                   key={campaign.title}
                   onClick={() => { setActiveCampaign(index); setOpenCampaignIndex(index); }}
                   style={style}
@@ -632,7 +640,6 @@ export default function Home() {
                   </button>
                 ))}
               </div>
-              <a className="campaign-folder-link" href={campaign.folder} target="_blank" rel="noopener noreferrer">Open full campaign folder ↗</a>
             </div>
             {campaignImageIndex !== null && (
               <div className="photo-lightbox" role="dialog" aria-modal="true" aria-label={`${campaign.title} full size image`}>
