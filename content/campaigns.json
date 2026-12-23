@@ -1,0 +1,1428 @@
+{
+  "source": "Portfolio (Avinash).pdf",
+  "campaigns": [
+    {
+      "slug": "ruby-hospital",
+      "published": true,
+      "client": "Ruby Hospital",
+      "category": "Healthcare",
+      "pdfPages": [
+        3
+      ],
+      "summary": "A city wide awareness campaign for Ruby Hospital built around real world emergency response scenarios. The imagery combined staged scenarios, medical infrastructure and leadership portraits, and ran in newspapers, on outdoor hoardings and on institutional platforms.",
+      "objective": "Communicate speed, expertise, and advanced medical capability through city wide awareness campaigns.",
+      "approach": "Concept driven storytelling focused on real world emergency response scenarios, highlighting specialised services such as first responder two wheeler units, advanced cardiac care, and pacemaker support systems. Visual narratives were built to communicate urgency, preparedness, and coordinated medical response.",
+      "execution": "Developed campaign imagery combining staged scenarios, medical infrastructure, and leadership portraits to present a complete view of the hospital’s services. Visuals were adapted for large format city wide deployment including newspapers, outdoor hoardings, and institutional communication platforms.",
+      "placements": [
+        {
+          "label": "Newspapers",
+          "evidence": "text and image",
+          "images": [
+            "campaigns/ruby-hospital/placements/ruby-hospital-placement-01.jpg"
+          ]
+        },
+        {
+          "label": "Outdoor hoardings",
+          "evidence": "text and image",
+          "images": [
+            "campaigns/ruby-hospital/placements/ruby-hospital-placement-02.jpg"
+          ]
+        },
+        {
+          "label": "Institutional communication platforms",
+          "evidence": "text",
+          "images": []
+        }
+      ],
+      "images": {
+        "final": [
+          {
+            "src": "campaigns/ruby-hospital/final/ruby-hospital-final-01.jpg",
+            "width": 2048,
+            "height": 1367,
+            "alt": "Ambulance and first responder scooter on a city road",
+            "pdfPage": 3
+          },
+          {
+            "src": "campaigns/ruby-hospital/final/ruby-hospital-final-02.jpg",
+            "width": 2048,
+            "height": 1365,
+            "alt": "First responder treating a patient at home",
+            "pdfPage": 3
+          },
+          {
+            "src": "campaigns/ruby-hospital/final/ruby-hospital-final-03.jpg",
+            "width": 1365,
+            "height": 2048,
+            "alt": "Hospital leadership team group portrait",
+            "pdfPage": 3
+          },
+          {
+            "src": "campaigns/ruby-hospital/final/ruby-hospital-final-04.jpg",
+            "width": 1179,
+            "height": 1798,
+            "alt": "Timely Aid on Two Wheelers print advertisement",
+            "pdfPage": 3
+          }
+        ],
+        "placements": [
+          {
+            "src": "campaigns/ruby-hospital/placements/ruby-hospital-placement-01.jpg",
+            "width": 1536,
+            "height": 2048,
+            "alt": "Full page advertisement in The Times of India",
+            "pdfPage": 3
+          },
+          {
+            "src": "campaigns/ruby-hospital/placements/ruby-hospital-placement-02.jpg",
+            "width": 1365,
+            "height": 2048,
+            "alt": "First Responder Scooter Service display beside a city road",
+            "pdfPage": 3
+          }
+        ],
+        "video": [],
+        "bts": [
+          {
+            "src": "campaigns/ruby-hospital/bts/ruby-hospital-bts-01.jpg",
+            "width": 1536,
+            "height": 2048,
+            "alt": "Camera rig set up in front of a CT scanner",
+            "pdfPage": 3
+          }
+        ]
+      },
+      "coverImage": "campaigns/ruby-hospital/final/ruby-hospital-final-01.jpg",
+      "missing": [
+        "image of placement: Institutional communication platforms (named in PDF text only)"
+      ],
+      "short": false
+    },
+    {
+      "slug": "dhruv-global-school",
+      "published": true,
+      "client": "Dhruv Global School",
+      "category": "Education",
+      "pdfPages": [
+        4,
+        5,
+        6
+      ],
+      "summary": "An education campaign built on the theory of multiple intelligences, showing one child excelling across academics, sport, arts and performance. Real world scenes were combined with green screen production and composited environments, and the work ran as visuals and films across the city's outdoor media.",
+      "objective": "Communicate education beyond conventional academics by highlighting the theory of multiple intelligences and holistic student development.",
+      "approach": "Concept driven storytelling showcasing students excelling across diverse disciplines including academics, sports, arts, and performance. Campaign visuals combined real world scenarios with green screen production and composited environments to express imagination, ambition, and limitless potential.",
+      "execution": "Developed integrated campaign visuals and films portraying students in multi dimensional roles, reinforcing the idea that one child can excel in multiple domains. Campaigns were adapted for large scale outdoor media including hoardings, buses, auto rickshaws, and institutional branding across the city.",
+      "placements": [
+        {
+          "label": "Hoardings",
+          "evidence": "text and image",
+          "images": [
+            "campaigns/dhruv-global-school/placements/dhruv-global-school-placement-01.jpg",
+            "campaigns/dhruv-global-school/placements/dhruv-global-school-placement-02.jpg",
+            "campaigns/dhruv-global-school/placements/dhruv-global-school-placement-03.jpg"
+          ]
+        },
+        {
+          "label": "Auto rickshaws",
+          "evidence": "text and image",
+          "images": [
+            "campaigns/dhruv-global-school/placements/dhruv-global-school-placement-04.jpg"
+          ]
+        },
+        {
+          "label": "Airport display",
+          "evidence": "image",
+          "images": [
+            "campaigns/dhruv-global-school/placements/dhruv-global-school-placement-05.jpg"
+          ]
+        },
+        {
+          "label": "Social media",
+          "evidence": "image",
+          "images": [
+            "campaigns/dhruv-global-school/placements/dhruv-global-school-placement-06.jpg"
+          ]
+        },
+        {
+          "label": "Buses",
+          "evidence": "text",
+          "images": []
+        },
+        {
+          "label": "Institutional branding",
+          "evidence": "text",
+          "images": []
+        }
+      ],
+      "images": {
+        "final": [
+          {
+            "src": "campaigns/dhruv-global-school/final/dhruv-global-school-final-01.jpg",
+            "width": 2048,
+            "height": 2048,
+            "alt": "Student leaping to a basketball hoop against a sunset",
+            "pdfPage": 5
+          },
+          {
+            "src": "campaigns/dhruv-global-school/final/dhruv-global-school-final-02.jpg",
+            "width": 2048,
+            "height": 2048,
+            "alt": "Student mid kick silhouetted against the sun",
+            "pdfPage": 5
+          },
+          {
+            "src": "campaigns/dhruv-global-school/final/dhruv-global-school-final-03.jpg",
+            "width": 720,
+            "height": 720,
+            "alt": "Child flying a wooden plane above the clouds",
+            "pdfPage": 5
+          },
+          {
+            "src": "campaigns/dhruv-global-school/final/dhruv-global-school-final-04.jpg",
+            "width": 1080,
+            "height": 1080,
+            "alt": "Child riding a giant crayon through the sky",
+            "pdfPage": 5
+          },
+          {
+            "src": "campaigns/dhruv-global-school/final/dhruv-global-school-final-05.jpg",
+            "width": 720,
+            "height": 720,
+            "alt": "Child climbing out of a bedroom window with a book",
+            "pdfPage": 5
+          },
+          {
+            "src": "campaigns/dhruv-global-school/final/dhruv-global-school-final-06.jpg",
+            "width": 720,
+            "height": 720,
+            "alt": "Child drawing a road into a sunset landscape",
+            "pdfPage": 5
+          },
+          {
+            "src": "campaigns/dhruv-global-school/final/dhruv-global-school-final-07.jpg",
+            "width": 720,
+            "height": 720,
+            "alt": "Child with a telescope on an open book in space",
+            "pdfPage": 5
+          },
+          {
+            "src": "campaigns/dhruv-global-school/final/dhruv-global-school-final-08.jpg",
+            "width": 2048,
+            "height": 1796,
+            "alt": "Student running across a school ground",
+            "pdfPage": 5
+          },
+          {
+            "src": "campaigns/dhruv-global-school/final/dhruv-global-school-final-09.jpg",
+            "width": 2048,
+            "height": 1796,
+            "alt": "Split image of a student in a science lab and in classical dance",
+            "pdfPage": 5
+          },
+          {
+            "src": "campaigns/dhruv-global-school/final/dhruv-global-school-final-10.jpg",
+            "width": 2048,
+            "height": 1366,
+            "alt": "Split image of a student doing yoga and playing football",
+            "pdfPage": 5
+          },
+          {
+            "src": "campaigns/dhruv-global-school/final/dhruv-global-school-final-11.jpg",
+            "width": 2048,
+            "height": 1247,
+            "alt": "Split image of a student with an abacus and a harmonium",
+            "pdfPage": 5
+          }
+        ],
+        "placements": [
+          {
+            "src": "campaigns/dhruv-global-school/placements/dhruv-global-school-placement-01.jpg",
+            "width": 1536,
+            "height": 2048,
+            "alt": "Dhruv admissions hoarding beside a road",
+            "pdfPage": 4
+          },
+          {
+            "src": "campaigns/dhruv-global-school/placements/dhruv-global-school-placement-02.jpg",
+            "width": 1536,
+            "height": 2048,
+            "alt": "Dhruv admissions hoarding above a showroom",
+            "pdfPage": 4
+          },
+          {
+            "src": "campaigns/dhruv-global-school/placements/dhruv-global-school-placement-03.jpg",
+            "width": 608,
+            "height": 1080,
+            "alt": "Dhruv pole banners along a city road",
+            "pdfPage": 4
+          },
+          {
+            "src": "campaigns/dhruv-global-school/placements/dhruv-global-school-placement-04.jpg",
+            "width": 1536,
+            "height": 2048,
+            "alt": "Dhruv branding on the back of an auto rickshaw",
+            "pdfPage": 4
+          },
+          {
+            "src": "campaigns/dhruv-global-school/placements/dhruv-global-school-placement-05.jpg",
+            "width": 1174,
+            "height": 751,
+            "alt": "Dhruv screen above an airport baggage carousel",
+            "pdfPage": 4
+          },
+          {
+            "src": "campaigns/dhruv-global-school/placements/dhruv-global-school-placement-06.jpg",
+            "width": 946,
+            "height": 2048,
+            "alt": "Sponsored Instagram post by dhruvglobal.school",
+            "pdfPage": 4
+          }
+        ],
+        "video": [
+          {
+            "src": "campaigns/dhruv-global-school/video/dhruv-global-school-video-01.jpg",
+            "width": 320,
+            "height": 180,
+            "alt": "Film still: student aiming an air pistol",
+            "pdfPage": 6,
+            "placeholder": true
+          },
+          {
+            "src": "campaigns/dhruv-global-school/video/dhruv-global-school-video-02.jpg",
+            "width": 320,
+            "height": 180,
+            "alt": "Film still: students working on a craft project",
+            "pdfPage": 6,
+            "placeholder": true
+          },
+          {
+            "src": "campaigns/dhruv-global-school/video/dhruv-global-school-video-03.jpg",
+            "width": 320,
+            "height": 180,
+            "alt": "Film still: figures performing yoga at a temple",
+            "pdfPage": 6,
+            "placeholder": true
+          },
+          {
+            "src": "campaigns/dhruv-global-school/video/dhruv-global-school-video-04.jpg",
+            "width": 320,
+            "height": 180,
+            "alt": "Film still: man with turmeric on his back",
+            "pdfPage": 6,
+            "placeholder": true
+          }
+        ],
+        "bts": [
+          {
+            "src": "campaigns/dhruv-global-school/bts/dhruv-global-school-bts-01.jpg",
+            "width": 2048,
+            "height": 1365,
+            "alt": "Student jumping on a green screen set",
+            "pdfPage": 5
+          },
+          {
+            "src": "campaigns/dhruv-global-school/bts/dhruv-global-school-bts-02.jpg",
+            "width": 2048,
+            "height": 1365,
+            "alt": "Student kicking on a green screen set",
+            "pdfPage": 5
+          },
+          {
+            "src": "campaigns/dhruv-global-school/bts/dhruv-global-school-bts-03.jpg",
+            "width": 1080,
+            "height": 1080,
+            "alt": "Green screen frames of children used in composites",
+            "pdfPage": 5
+          }
+        ]
+      },
+      "coverImage": "campaigns/dhruv-global-school/final/dhruv-global-school-final-01.jpg",
+      "missing": [
+        "real video files or links for 4 video thumbnail(s); thumbnails are placeholders",
+        "image of placement: Buses (named in PDF text only)",
+        "image of placement: Institutional branding (named in PDF text only)"
+      ],
+      "short": false
+    },
+    {
+      "slug": "marriott-bonvoy-hyatt",
+      "published": true,
+      "client": "Marriott Bonvoy and Hyatt",
+      "category": "Hospitality",
+      "pdfPages": [
+        7,
+        8,
+        9,
+        10
+      ],
+      "summary": "Ongoing seasonal and contextual campaigns across hotel properties, responding to festivals, property launches and changing guest experiences. The work covered interiors, food and beverage, guest experiences and corporate portraits, and ran on social media, in print and on outdoor hoardings.",
+      "objective": "Create a consistent yet evolving visual narrative across properties, campaigns, and seasons, aligned with brand standards and on ground requirements.",
+      "approach": "Campaigns were curated seasonally and contextually, responding to festivals, property launches, cultural initiatives, and changing guest experiences. Each phase focused on highlighting relevant spaces, offerings, and people while maintaining a cohesive brand language.",
+      "execution": "Developed a wide range of visual content covering interiors, food and beverage, guest experiences, and corporate portraits, planned to support ongoing social media communication and campaign needs.",
+      "placements": [
+        {
+          "label": "Newspapers",
+          "evidence": "image",
+          "images": [
+            "campaigns/marriott-bonvoy-hyatt/placements/marriott-bonvoy-hyatt-placement-01.jpg",
+            "campaigns/marriott-bonvoy-hyatt/placements/marriott-bonvoy-hyatt-placement-02.jpg"
+          ]
+        },
+        {
+          "label": "Outdoor hoardings",
+          "evidence": "image",
+          "images": [
+            "campaigns/marriott-bonvoy-hyatt/placements/marriott-bonvoy-hyatt-placement-03.jpg",
+            "campaigns/marriott-bonvoy-hyatt/placements/marriott-bonvoy-hyatt-placement-04.jpg",
+            "campaigns/marriott-bonvoy-hyatt/placements/marriott-bonvoy-hyatt-placement-05.jpg"
+          ]
+        },
+        {
+          "label": "Social media",
+          "evidence": "text and image",
+          "images": [
+            "campaigns/marriott-bonvoy-hyatt/placements/marriott-bonvoy-hyatt-placement-06.jpg"
+          ]
+        }
+      ],
+      "images": {
+        "final": [
+          {
+            "src": "campaigns/marriott-bonvoy-hyatt/final/marriott-bonvoy-hyatt-final-01.jpg",
+            "width": 2048,
+            "height": 1357,
+            "alt": "Rooftop terrace restaurant at dusk",
+            "pdfPage": 7
+          },
+          {
+            "src": "campaigns/marriott-bonvoy-hyatt/final/marriott-bonvoy-hyatt-final-02.jpg",
+            "width": 2048,
+            "height": 1365,
+            "alt": "Pool and pavilion at sunset",
+            "pdfPage": 7
+          },
+          {
+            "src": "campaigns/marriott-bonvoy-hyatt/final/marriott-bonvoy-hyatt-final-03.jpg",
+            "width": 2048,
+            "height": 1365,
+            "alt": "Hotel guest room",
+            "pdfPage": 7
+          },
+          {
+            "src": "campaigns/marriott-bonvoy-hyatt/final/marriott-bonvoy-hyatt-final-04.jpg",
+            "width": 2048,
+            "height": 1365,
+            "alt": "Two chefs plating desserts",
+            "pdfPage": 7
+          },
+          {
+            "src": "campaigns/marriott-bonvoy-hyatt/final/marriott-bonvoy-hyatt-final-05.jpg",
+            "width": 2048,
+            "height": 1365,
+            "alt": "Legs on a striped towel beside a pool with a drink tray",
+            "pdfPage": 7
+          },
+          {
+            "src": "campaigns/marriott-bonvoy-hyatt/final/marriott-bonvoy-hyatt-final-06.jpg",
+            "width": 2048,
+            "height": 1365,
+            "alt": "Guest dining on a balcony overlooking hills",
+            "pdfPage": 7
+          },
+          {
+            "src": "campaigns/marriott-bonvoy-hyatt/final/marriott-bonvoy-hyatt-final-07.jpg",
+            "width": 2048,
+            "height": 1365,
+            "alt": "Afternoon tea on a balcony",
+            "pdfPage": 7
+          },
+          {
+            "src": "campaigns/marriott-bonvoy-hyatt/final/marriott-bonvoy-hyatt-final-08.jpg",
+            "width": 2048,
+            "height": 1365,
+            "alt": "Cocktails and canapés beside a pool",
+            "pdfPage": 7
+          },
+          {
+            "src": "campaigns/marriott-bonvoy-hyatt/final/marriott-bonvoy-hyatt-final-09.jpg",
+            "width": 2048,
+            "height": 1365,
+            "alt": "Hands reaching over a grazing table",
+            "pdfPage": 7
+          },
+          {
+            "src": "campaigns/marriott-bonvoy-hyatt/final/marriott-bonvoy-hyatt-final-10.jpg",
+            "width": 2048,
+            "height": 1365,
+            "alt": "Guest resting in a hammock in a forest",
+            "pdfPage": 7
+          },
+          {
+            "src": "campaigns/marriott-bonvoy-hyatt/final/marriott-bonvoy-hyatt-final-11.jpg",
+            "width": 1365,
+            "height": 2048,
+            "alt": "Staff in front of a Christmas tree in a hotel lobby",
+            "pdfPage": 7
+          },
+          {
+            "src": "campaigns/marriott-bonvoy-hyatt/final/marriott-bonvoy-hyatt-final-12.jpg",
+            "width": 1365,
+            "height": 2048,
+            "alt": "Santa Claus with a giant ornament",
+            "pdfPage": 7
+          },
+          {
+            "src": "campaigns/marriott-bonvoy-hyatt/final/marriott-bonvoy-hyatt-final-13.jpg",
+            "width": 1365,
+            "height": 2048,
+            "alt": "Child in a chef's hat making dough",
+            "pdfPage": 7
+          },
+          {
+            "src": "campaigns/marriott-bonvoy-hyatt/final/marriott-bonvoy-hyatt-final-14.jpg",
+            "width": 1375,
+            "height": 2048,
+            "alt": "Gloved hand plating a strawberry dessert",
+            "pdfPage": 7
+          },
+          {
+            "src": "campaigns/marriott-bonvoy-hyatt/final/marriott-bonvoy-hyatt-final-15.jpg",
+            "width": 1365,
+            "height": 2048,
+            "alt": "Guest in an infinity pool facing the hills",
+            "pdfPage": 7
+          },
+          {
+            "src": "campaigns/marriott-bonvoy-hyatt/final/marriott-bonvoy-hyatt-final-16.jpg",
+            "width": 1365,
+            "height": 2048,
+            "alt": "Drink being poured beside a book",
+            "pdfPage": 7
+          },
+          {
+            "src": "campaigns/marriott-bonvoy-hyatt/final/marriott-bonvoy-hyatt-final-17.jpg",
+            "width": 1365,
+            "height": 2048,
+            "alt": "Pink frozen cocktail",
+            "pdfPage": 7
+          },
+          {
+            "src": "campaigns/marriott-bonvoy-hyatt/final/marriott-bonvoy-hyatt-final-18.jpg",
+            "width": 1365,
+            "height": 2048,
+            "alt": "Tea being poured beside a dessert stand",
+            "pdfPage": 7
+          },
+          {
+            "src": "campaigns/marriott-bonvoy-hyatt/final/marriott-bonvoy-hyatt-final-19.jpg",
+            "width": 1365,
+            "height": 2048,
+            "alt": "Man harvesting in a strawberry field",
+            "pdfPage": 7
+          },
+          {
+            "src": "campaigns/marriott-bonvoy-hyatt/final/marriott-bonvoy-hyatt-final-20.jpg",
+            "width": 1365,
+            "height": 2048,
+            "alt": "Yellow cocktail beside a pool",
+            "pdfPage": 7
+          },
+          {
+            "src": "campaigns/marriott-bonvoy-hyatt/final/marriott-bonvoy-hyatt-final-21.jpg",
+            "width": 1365,
+            "height": 2048,
+            "alt": "Guests toasting over a festive feast",
+            "pdfPage": 7
+          },
+          {
+            "src": "campaigns/marriott-bonvoy-hyatt/final/marriott-bonvoy-hyatt-final-22.jpg",
+            "width": 1153,
+            "height": 2048,
+            "alt": "Child painting at an easel",
+            "pdfPage": 7
+          },
+          {
+            "src": "campaigns/marriott-bonvoy-hyatt/final/marriott-bonvoy-hyatt-final-23.jpg",
+            "width": 1365,
+            "height": 2048,
+            "alt": "Bartender at Rika After Dark, Park Hyatt Hyderabad",
+            "pdfPage": 9
+          },
+          {
+            "src": "campaigns/marriott-bonvoy-hyatt/final/marriott-bonvoy-hyatt-final-24.jpg",
+            "width": 1365,
+            "height": 2048,
+            "alt": "Woman holding a martini",
+            "pdfPage": 9
+          },
+          {
+            "src": "campaigns/marriott-bonvoy-hyatt/final/marriott-bonvoy-hyatt-final-25.jpg",
+            "width": 1380,
+            "height": 2048,
+            "alt": "Whisky glass beside the Rika sign",
+            "pdfPage": 9
+          },
+          {
+            "src": "campaigns/marriott-bonvoy-hyatt/final/marriott-bonvoy-hyatt-final-26.jpg",
+            "width": 1365,
+            "height": 2048,
+            "alt": "Bar table set with plates of food",
+            "pdfPage": 9
+          },
+          {
+            "src": "campaigns/marriott-bonvoy-hyatt/final/marriott-bonvoy-hyatt-final-27.jpg",
+            "width": 1365,
+            "height": 2048,
+            "alt": "Woman sipping a pink cocktail in warm light",
+            "pdfPage": 9
+          }
+        ],
+        "placements": [
+          {
+            "src": "campaigns/marriott-bonvoy-hyatt/placements/marriott-bonvoy-hyatt-placement-01.jpg",
+            "width": 1027,
+            "height": 1600,
+            "alt": "Hyderabad Times page announcing Rika After Dark at Park Hyatt Hyderabad",
+            "pdfPage": 9
+          },
+          {
+            "src": "campaigns/marriott-bonvoy-hyatt/placements/marriott-bonvoy-hyatt-placement-02.jpg",
+            "width": 1157,
+            "height": 473,
+            "alt": "Newspaper feature on rooftop dining at The Westin Pune",
+            "pdfPage": 10
+          },
+          {
+            "src": "campaigns/marriott-bonvoy-hyatt/placements/marriott-bonvoy-hyatt-placement-03.jpg",
+            "width": 1536,
+            "height": 2048,
+            "alt": "Asilo Terrace Now Open hoarding on a building",
+            "pdfPage": 10
+          },
+          {
+            "src": "campaigns/marriott-bonvoy-hyatt/placements/marriott-bonvoy-hyatt-placement-04.jpg",
+            "width": 1040,
+            "height": 468,
+            "alt": "Asilo Terrace Now Open hoarding over a road",
+            "pdfPage": 10
+          },
+          {
+            "src": "campaigns/marriott-bonvoy-hyatt/placements/marriott-bonvoy-hyatt-placement-05.jpg",
+            "width": 1239,
+            "height": 2048,
+            "alt": "Le Méridien Mahabaleshwar hoarding",
+            "pdfPage": 10
+          },
+          {
+            "src": "campaigns/marriott-bonvoy-hyatt/placements/marriott-bonvoy-hyatt-placement-06.jpg",
+            "width": 946,
+            "height": 2048,
+            "alt": "Sponsored Instagram post by marriottbonvoy",
+            "pdfPage": 10
+          }
+        ],
+        "video": [
+          {
+            "src": "campaigns/marriott-bonvoy-hyatt/video/marriott-bonvoy-hyatt-video-01.jpg",
+            "width": 320,
+            "height": 180,
+            "alt": "Film still: woman in sunlit foliage",
+            "pdfPage": 8,
+            "placeholder": true
+          },
+          {
+            "src": "campaigns/marriott-bonvoy-hyatt/video/marriott-bonvoy-hyatt-video-02.jpg",
+            "width": 320,
+            "height": 180,
+            "alt": "Film still: housekeeper arranging a room",
+            "pdfPage": 8,
+            "placeholder": true
+          },
+          {
+            "src": "campaigns/marriott-bonvoy-hyatt/video/marriott-bonvoy-hyatt-video-03.jpg",
+            "width": 320,
+            "height": 180,
+            "alt": "Reel still: drink being poured",
+            "pdfPage": 8,
+            "placeholder": true
+          },
+          {
+            "src": "campaigns/marriott-bonvoy-hyatt/video/marriott-bonvoy-hyatt-video-04.jpg",
+            "width": 320,
+            "height": 180,
+            "alt": "Reel still: plated dessert",
+            "pdfPage": 8,
+            "placeholder": true
+          },
+          {
+            "src": "campaigns/marriott-bonvoy-hyatt/video/marriott-bonvoy-hyatt-video-05.jpg",
+            "width": 320,
+            "height": 180,
+            "alt": "Reel still: spices in a pot",
+            "pdfPage": 8,
+            "placeholder": true
+          },
+          {
+            "src": "campaigns/marriott-bonvoy-hyatt/video/marriott-bonvoy-hyatt-video-06.jpg",
+            "width": 320,
+            "height": 180,
+            "alt": "Reel still: milk being poured into tea",
+            "pdfPage": 8,
+            "placeholder": true
+          },
+          {
+            "src": "campaigns/marriott-bonvoy-hyatt/video/marriott-bonvoy-hyatt-video-07.jpg",
+            "width": 320,
+            "height": 180,
+            "alt": "Reel still: swimmer in a pool",
+            "pdfPage": 8,
+            "placeholder": true
+          },
+          {
+            "src": "campaigns/marriott-bonvoy-hyatt/video/marriott-bonvoy-hyatt-video-08.jpg",
+            "width": 320,
+            "height": 180,
+            "alt": "Reel still: tea service",
+            "pdfPage": 8,
+            "placeholder": true
+          },
+          {
+            "src": "campaigns/marriott-bonvoy-hyatt/video/marriott-bonvoy-hyatt-video-09.jpg",
+            "width": 320,
+            "height": 180,
+            "alt": "Reel still: woman dancing at a bar",
+            "pdfPage": 8,
+            "placeholder": true
+          },
+          {
+            "src": "campaigns/marriott-bonvoy-hyatt/video/marriott-bonvoy-hyatt-video-10.jpg",
+            "width": 320,
+            "height": 180,
+            "alt": "Reel still: food on a grill tray",
+            "pdfPage": 8,
+            "placeholder": true
+          }
+        ],
+        "bts": [
+          {
+            "src": "campaigns/marriott-bonvoy-hyatt/bts/marriott-bonvoy-hyatt-bts-01.jpg",
+            "width": 1080,
+            "height": 1920,
+            "alt": "Photographer behind a camera on a tripod in a restaurant",
+            "pdfPage": 10
+          },
+          {
+            "src": "campaigns/marriott-bonvoy-hyatt/bts/marriott-bonvoy-hyatt-bts-02.jpg",
+            "width": 1080,
+            "height": 1920,
+            "alt": "Crew checking a shot on camera beside a food setup",
+            "pdfPage": 10
+          }
+        ]
+      },
+      "coverImage": "campaigns/marriott-bonvoy-hyatt/final/marriott-bonvoy-hyatt-final-01.jpg",
+      "missing": [
+        "real video files or links for 10 video thumbnail(s); thumbnails are placeholders"
+      ],
+      "short": false
+    },
+    {
+      "slug": "nws-silvogue-by-ranka",
+      "published": true,
+      "client": "NWS and Silvogue by Ranka",
+      "category": "Jewellery",
+      "pdfPages": [
+        11,
+        12
+      ],
+      "summary": "Model led jewellery campaigns that focus on craftsmanship and finish. The imagery was developed for magazine features, newspaper publications and outdoor billboards.",
+      "objective": "Showcase jewellery collections with clarity and sophistication.",
+      "approach": "Detail driven, model led visuals highlighting craftsmanship and finish.",
+      "execution": "Campaign imagery developed for magazine features, newspaper publications, and outdoor billboards.",
+      "placements": [
+        {
+          "label": "Outdoor billboards",
+          "evidence": "text and image",
+          "images": [
+            "campaigns/nws-silvogue-by-ranka/placements/nws-silvogue-by-ranka-placement-01.jpg",
+            "campaigns/nws-silvogue-by-ranka/placements/nws-silvogue-by-ranka-placement-02.jpg"
+          ]
+        },
+        {
+          "label": "Magazine features",
+          "evidence": "text and image",
+          "images": [
+            "campaigns/nws-silvogue-by-ranka/placements/nws-silvogue-by-ranka-placement-03.jpg"
+          ]
+        },
+        {
+          "label": "Newspaper publications",
+          "evidence": "text and image",
+          "images": [
+            "campaigns/nws-silvogue-by-ranka/placements/nws-silvogue-by-ranka-placement-04.jpg"
+          ]
+        }
+      ],
+      "images": {
+        "final": [
+          {
+            "src": "campaigns/nws-silvogue-by-ranka/final/nws-silvogue-by-ranka-final-01.jpg",
+            "width": 1365,
+            "height": 2048,
+            "alt": "Model in a green lehenga and emerald necklace at sunset",
+            "pdfPage": 11
+          },
+          {
+            "src": "campaigns/nws-silvogue-by-ranka/final/nws-silvogue-by-ranka-final-02.jpg",
+            "width": 1365,
+            "height": 2048,
+            "alt": "Model in a white outfit with a green necklace",
+            "pdfPage": 11
+          },
+          {
+            "src": "campaigns/nws-silvogue-by-ranka/final/nws-silvogue-by-ranka-final-03.jpg",
+            "width": 2048,
+            "height": 1365,
+            "alt": "Model with a sapphire necklace and earrings",
+            "pdfPage": 11
+          },
+          {
+            "src": "campaigns/nws-silvogue-by-ranka/final/nws-silvogue-by-ranka-final-04.jpg",
+            "width": 1365,
+            "height": 2048,
+            "alt": "Close up of a sapphire earring, ring and pendant",
+            "pdfPage": 11
+          },
+          {
+            "src": "campaigns/nws-silvogue-by-ranka/final/nws-silvogue-by-ranka-final-05.jpg",
+            "width": 1365,
+            "height": 2048,
+            "alt": "Model touching a gold and emerald earring",
+            "pdfPage": 11
+          },
+          {
+            "src": "campaigns/nws-silvogue-by-ranka/final/nws-silvogue-by-ranka-final-06.jpg",
+            "width": 2048,
+            "height": 1525,
+            "alt": "Close up of a pearl and sapphire choker",
+            "pdfPage": 11
+          },
+          {
+            "src": "campaigns/nws-silvogue-by-ranka/final/nws-silvogue-by-ranka-final-07.jpg",
+            "width": 1365,
+            "height": 2048,
+            "alt": "Close up of a ruby stud earring",
+            "pdfPage": 11
+          },
+          {
+            "src": "campaigns/nws-silvogue-by-ranka/final/nws-silvogue-by-ranka-final-08.jpg",
+            "width": 1365,
+            "height": 2048,
+            "alt": "Close up of an emerald pendant necklace",
+            "pdfPage": 11
+          }
+        ],
+        "placements": [
+          {
+            "src": "campaigns/nws-silvogue-by-ranka/placements/nws-silvogue-by-ranka-placement-01.jpg",
+            "width": 1536,
+            "height": 2048,
+            "alt": "Essence collection billboard on a building",
+            "pdfPage": 11
+          },
+          {
+            "src": "campaigns/nws-silvogue-by-ranka/placements/nws-silvogue-by-ranka-placement-02.jpg",
+            "width": 1536,
+            "height": 2048,
+            "alt": "N.W. Shamsett Jewellers billboard above a shopfront",
+            "pdfPage": 11
+          },
+          {
+            "src": "campaigns/nws-silvogue-by-ranka/placements/nws-silvogue-by-ranka-placement-03.jpg",
+            "width": 1080,
+            "height": 1920,
+            "alt": "Femina magazine cover",
+            "pdfPage": 11
+          },
+          {
+            "src": "campaigns/nws-silvogue-by-ranka/placements/nws-silvogue-by-ranka-placement-04.jpg",
+            "width": 1179,
+            "height": 1534,
+            "alt": "Printed N.W. Shamsett Jewellers advertisement",
+            "pdfPage": 11
+          }
+        ],
+        "video": [
+          {
+            "src": "campaigns/nws-silvogue-by-ranka/video/nws-silvogue-by-ranka-video-01.jpg",
+            "width": 360,
+            "height": 640,
+            "alt": "Silvogue film still: model in red with a silver necklace",
+            "pdfPage": 12,
+            "placeholder": true
+          },
+          {
+            "src": "campaigns/nws-silvogue-by-ranka/video/nws-silvogue-by-ranka-video-02.jpg",
+            "width": 360,
+            "height": 640,
+            "alt": "Silvogue film still: model in a silver choker",
+            "pdfPage": 12,
+            "placeholder": true
+          },
+          {
+            "src": "campaigns/nws-silvogue-by-ranka/video/nws-silvogue-by-ranka-video-03.jpg",
+            "width": 360,
+            "height": 640,
+            "alt": "Silvogue film still: model with a statement necklace",
+            "pdfPage": 12,
+            "placeholder": true
+          },
+          {
+            "src": "campaigns/nws-silvogue-by-ranka/video/nws-silvogue-by-ranka-video-04.jpg",
+            "width": 360,
+            "height": 640,
+            "alt": "Silvogue film still: silver earring and necklace close up",
+            "pdfPage": 12,
+            "placeholder": true
+          },
+          {
+            "src": "campaigns/nws-silvogue-by-ranka/video/nws-silvogue-by-ranka-video-05.jpg",
+            "width": 360,
+            "height": 640,
+            "alt": "Silvogue film still: couple in silver jewellery",
+            "pdfPage": 12,
+            "placeholder": true
+          },
+          {
+            "src": "campaigns/nws-silvogue-by-ranka/video/nws-silvogue-by-ranka-video-06.jpg",
+            "width": 360,
+            "height": 640,
+            "alt": "Silvogue film still: couple on red drapes",
+            "pdfPage": 12,
+            "placeholder": true
+          },
+          {
+            "src": "campaigns/nws-silvogue-by-ranka/video/nws-silvogue-by-ranka-video-07.jpg",
+            "width": 360,
+            "height": 640,
+            "alt": "Silvogue film still: man in a patterned jacket",
+            "pdfPage": 12,
+            "placeholder": true
+          },
+          {
+            "src": "campaigns/nws-silvogue-by-ranka/video/nws-silvogue-by-ranka-video-08.jpg",
+            "width": 360,
+            "height": 640,
+            "alt": "Silvogue film title card",
+            "pdfPage": 12,
+            "placeholder": true
+          }
+        ],
+        "bts": []
+      },
+      "coverImage": "campaigns/nws-silvogue-by-ranka/final/nws-silvogue-by-ranka-final-01.jpg",
+      "missing": [
+        "real video files or links for 8 video thumbnail(s); thumbnails are placeholders"
+      ],
+      "short": false
+    },
+    {
+      "slug": "skinvest",
+      "published": true,
+      "client": "Skinvest",
+      "category": "Skincare",
+      "pdfPages": [
+        13,
+        14
+      ],
+      "summary": "A premium skincare identity built from pre launch through product, lifestyle and talent based campaigns. The work was used for brand communication, PR features and digital marketing, and appeared in editorial features and campaign films.",
+      "objective": "Establish a premium skincare identity from pre launch.",
+      "approach": "Develop clean, product focused and lifestyle driven visuals aligned with editorial standards and digital platforms.",
+      "execution": "Directed and produced product, lifestyle, and talent based campaigns for brand communication, PR features, and digital marketing usage.",
+      "placements": [
+        {
+          "label": "Editorial features",
+          "evidence": "text and image",
+          "images": [
+            "campaigns/skinvest/placements/skinvest-placement-01.jpg",
+            "campaigns/skinvest/placements/skinvest-placement-02.jpg",
+            "campaigns/skinvest/placements/skinvest-placement-03.jpg",
+            "campaigns/skinvest/placements/skinvest-placement-04.jpg",
+            "campaigns/skinvest/placements/skinvest-placement-05.jpg",
+            "campaigns/skinvest/placements/skinvest-placement-06.jpg",
+            "campaigns/skinvest/placements/skinvest-placement-07.jpg"
+          ]
+        },
+        {
+          "label": "Digital marketing",
+          "evidence": "text",
+          "images": []
+        }
+      ],
+      "images": {
+        "final": [
+          {
+            "src": "campaigns/skinvest/final/skinvest-final-01.jpg",
+            "width": 2048,
+            "height": 1365,
+            "alt": "Four women on a sofa holding Skinvest products",
+            "pdfPage": 13
+          },
+          {
+            "src": "campaigns/skinvest/final/skinvest-final-02.jpg",
+            "width": 2048,
+            "height": 1365,
+            "alt": "Group of friends laughing with Skinvest sunscreen",
+            "pdfPage": 13
+          },
+          {
+            "src": "campaigns/skinvest/final/skinvest-final-03.jpg",
+            "width": 2048,
+            "height": 1365,
+            "alt": "Woman in a sun hat holding a yellow sunscreen",
+            "pdfPage": 13
+          },
+          {
+            "src": "campaigns/skinvest/final/skinvest-final-04.jpg",
+            "width": 1365,
+            "height": 2048,
+            "alt": "Three people lying together on a bed",
+            "pdfPage": 13
+          },
+          {
+            "src": "campaigns/skinvest/final/skinvest-final-05.jpg",
+            "width": 1365,
+            "height": 2048,
+            "alt": "Woman using a gua sha on her face",
+            "pdfPage": 13
+          },
+          {
+            "src": "campaigns/skinvest/final/skinvest-final-06.jpg",
+            "width": 1365,
+            "height": 2048,
+            "alt": "Woman applying under eye cream",
+            "pdfPage": 13
+          },
+          {
+            "src": "campaigns/skinvest/final/skinvest-final-07.jpg",
+            "width": 1365,
+            "height": 2048,
+            "alt": "Woman with a Skinvest tube against her arm",
+            "pdfPage": 13
+          },
+          {
+            "src": "campaigns/skinvest/final/skinvest-final-08.jpg",
+            "width": 1365,
+            "height": 2048,
+            "alt": "Man resting his chin on a Skinvest bottle",
+            "pdfPage": 13
+          },
+          {
+            "src": "campaigns/skinvest/final/skinvest-final-09.jpg",
+            "width": 1365,
+            "height": 2048,
+            "alt": "Skinvest bottle balanced on a leg",
+            "pdfPage": 13
+          },
+          {
+            "src": "campaigns/skinvest/final/skinvest-final-10.jpg",
+            "width": 1365,
+            "height": 2048,
+            "alt": "Man using a dropper serum",
+            "pdfPage": 13
+          },
+          {
+            "src": "campaigns/skinvest/final/skinvest-final-11.jpg",
+            "width": 1365,
+            "height": 2048,
+            "alt": "Woman applying mascara",
+            "pdfPage": 13
+          },
+          {
+            "src": "campaigns/skinvest/final/skinvest-final-12.jpg",
+            "width": 1365,
+            "height": 2048,
+            "alt": "Woman holding a Skinvest bottle against the sun",
+            "pdfPage": 13
+          }
+        ],
+        "placements": [
+          {
+            "src": "campaigns/skinvest/placements/skinvest-placement-01.jpg",
+            "width": 1179,
+            "height": 1164,
+            "alt": "ELLE feature on Skinvest sunscreen",
+            "pdfPage": 14
+          },
+          {
+            "src": "campaigns/skinvest/placements/skinvest-placement-02.jpg",
+            "width": 1179,
+            "height": 1974,
+            "alt": "ELLE feature on Skinvest Clear Win Cleanser",
+            "pdfPage": 14
+          },
+          {
+            "src": "campaigns/skinvest/placements/skinvest-placement-03.jpg",
+            "width": 1179,
+            "height": 1465,
+            "alt": "Indian Express beauty feature on Skinvest",
+            "pdfPage": 14
+          },
+          {
+            "src": "campaigns/skinvest/placements/skinvest-placement-04.jpg",
+            "width": 1179,
+            "height": 1168,
+            "alt": "Harper's Bazaar India feature on Skinvest Smoothie",
+            "pdfPage": 14
+          },
+          {
+            "src": "campaigns/skinvest/placements/skinvest-placement-05.jpg",
+            "width": 1179,
+            "height": 1378,
+            "alt": "Cosmopolitan feature with Skinvest",
+            "pdfPage": 14
+          },
+          {
+            "src": "campaigns/skinvest/placements/skinvest-placement-06.jpg",
+            "width": 1179,
+            "height": 1168,
+            "alt": "Femina feature on Skinvest Smoothie",
+            "pdfPage": 14
+          },
+          {
+            "src": "campaigns/skinvest/placements/skinvest-placement-07.jpg",
+            "width": 1179,
+            "height": 1343,
+            "alt": "Femina magazine spread with Skinvest",
+            "pdfPage": 14
+          }
+        ],
+        "video": [
+          {
+            "src": "campaigns/skinvest/video/skinvest-video-01.jpg",
+            "width": 320,
+            "height": 180,
+            "alt": "Campaign film still: three friends with a dropper serum",
+            "pdfPage": 14,
+            "placeholder": true
+          },
+          {
+            "src": "campaigns/skinvest/video/skinvest-video-02.jpg",
+            "width": 320,
+            "height": 180,
+            "alt": "Campaign film still: man smiling with a product",
+            "pdfPage": 14,
+            "placeholder": true
+          }
+        ],
+        "bts": [
+          {
+            "src": "campaigns/skinvest/bts/skinvest-bts-01.jpg",
+            "width": 1080,
+            "height": 1920,
+            "alt": "Crew filming on a terrace set",
+            "pdfPage": 14
+          }
+        ]
+      },
+      "coverImage": "campaigns/skinvest/final/skinvest-final-01.jpg",
+      "missing": [
+        "real video files or links for 2 video thumbnail(s); thumbnails are placeholders",
+        "image of placement: Digital marketing (named in PDF text only)"
+      ],
+      "short": false
+    },
+    {
+      "slug": "goego",
+      "published": true,
+      "client": "GoEgo",
+      "category": "EV Charging",
+      "pdfPages": [
+        19
+      ],
+      "summary": "A campaign promoting electric mobility as an alternative to fuel based transport. Multiple frames were combined into single composites about environmental impact and conscious choices, for digital and brand communication.",
+      "objective": "Promote electric mobility as a responsible and future ready alternative to fuel based transportation.",
+      "approach": "Concept driven visuals combining multiple frames into single compositions to communicate environmental impact, conscious choices, and the shift toward sustainable transport.",
+      "execution": "Shot and composited campaign imagery highlighting electric charging infrastructure, environmental symbolism, and human interaction, developed for digital and brand communication platforms.",
+      "placements": [
+        {
+          "label": "Digital and brand communication platforms",
+          "evidence": "text",
+          "images": []
+        }
+      ],
+      "images": {
+        "final": [
+          {
+            "src": "campaigns/goego/final/goego-final-01.jpg",
+            "width": 2048,
+            "height": 1365,
+            "alt": "Electric scooter beside a GoEgo charging point",
+            "pdfPage": 19
+          },
+          {
+            "src": "campaigns/goego/final/goego-final-02.jpg",
+            "width": 2048,
+            "height": 1093,
+            "alt": "Composite of hands hugging a tree beside a forest fire, with its source frame",
+            "pdfPage": 19
+          },
+          {
+            "src": "campaigns/goego/final/goego-final-03.jpg",
+            "width": 2048,
+            "height": 579,
+            "alt": "Composite of books on a desk, with its source frame",
+            "pdfPage": 19
+          },
+          {
+            "src": "campaigns/goego/final/goego-final-04.jpg",
+            "width": 2048,
+            "height": 563,
+            "alt": "Composite of joined hands, with its source frame",
+            "pdfPage": 19
+          },
+          {
+            "src": "campaigns/goego/final/goego-final-05.jpg",
+            "width": 2048,
+            "height": 854,
+            "alt": "Composite of a figure walking through doorways at sunset, with its source frames",
+            "pdfPage": 19
+          },
+          {
+            "src": "campaigns/goego/final/goego-final-06.jpg",
+            "width": 2048,
+            "height": 1174,
+            "alt": "Composite of a plastic bottle water drop over the sea, with its source frame",
+            "pdfPage": 19
+          },
+          {
+            "src": "campaigns/goego/final/goego-final-07.jpg",
+            "width": 2048,
+            "height": 1117,
+            "alt": "Composite of a photo held up to a road, with its source frames",
+            "pdfPage": 19
+          },
+          {
+            "src": "campaigns/goego/final/goego-final-08.jpg",
+            "width": 2048,
+            "height": 521,
+            "alt": "Composite of a figure carrying the earth, with its source frame",
+            "pdfPage": 19
+          }
+        ],
+        "placements": [],
+        "video": [],
+        "bts": []
+      },
+      "coverImage": "campaigns/goego/final/goego-final-01.jpg",
+      "missing": [
+        "image of placement: Digital and brand communication platforms (named in PDF text only)",
+        "any placement image"
+      ],
+      "short": false
+    },
+    {
+      "slug": "wet-n-joy",
+      "published": true,
+      "client": "Wet n Joy",
+      "category": "Water and Amusement Park",
+      "pdfPages": [
+        23,
+        24
+      ],
+      "summary": "Campaigns positioning the park as a large scale destination for families and thrill seekers, combining scale and movement with humour driven storytelling. The work ran on outdoor and digital platforms, including bus advertising, with reels made for social media.",
+      "objective": "Position the park as a large scale, experience driven destination for families and thrill seekers.",
+      "approach": "Experience led visuals highlighting scale, movement, and emotion, combined with humour driven storytelling for digital and outdoor ads.",
+      "execution": "Directed and shot campaigns for outdoor and digital platforms, along with reels designed for social media reach and recall.",
+      "placements": [
+        {
+          "label": "Buses (large format outdoor)",
+          "evidence": "image",
+          "images": [
+            "campaigns/wet-n-joy/placements/wet-n-joy-placement-01.jpg",
+            "campaigns/wet-n-joy/placements/wet-n-joy-placement-02.jpg",
+            "campaigns/wet-n-joy/placements/wet-n-joy-placement-03.jpg",
+            "campaigns/wet-n-joy/placements/wet-n-joy-placement-04.jpg"
+          ]
+        },
+        {
+          "label": "Digital platforms and social media reels",
+          "evidence": "text",
+          "images": []
+        }
+      ],
+      "images": {
+        "final": [
+          {
+            "src": "campaigns/wet-n-joy/final/wet-n-joy-final-01.jpg",
+            "width": 2048,
+            "height": 1332,
+            "alt": "Aerial view of the amusement park and mountains",
+            "pdfPage": 23
+          },
+          {
+            "src": "campaigns/wet-n-joy/final/wet-n-joy-final-02.jpg",
+            "width": 2048,
+            "height": 1365,
+            "alt": "Woman posing on top of a ride",
+            "pdfPage": 23
+          },
+          {
+            "src": "campaigns/wet-n-joy/final/wet-n-joy-final-03.jpg",
+            "width": 1122,
+            "height": 1280,
+            "alt": "Woman in a striped dress jumping with joy",
+            "pdfPage": 24
+          },
+          {
+            "src": "campaigns/wet-n-joy/final/wet-n-joy-final-04.jpg",
+            "width": 971,
+            "height": 1280,
+            "alt": "Man in a denim jacket cheering",
+            "pdfPage": 24
+          }
+        ],
+        "placements": [
+          {
+            "src": "campaigns/wet-n-joy/placements/wet-n-joy-placement-01.jpg",
+            "width": 1280,
+            "height": 960,
+            "alt": "Magic Mountain advertising wrapped on a city bus",
+            "pdfPage": 24
+          },
+          {
+            "src": "campaigns/wet-n-joy/placements/wet-n-joy-placement-02.jpg",
+            "width": 1040,
+            "height": 780,
+            "alt": "Magic Mountain advertising on the side of a bus",
+            "pdfPage": 24
+          },
+          {
+            "src": "campaigns/wet-n-joy/placements/wet-n-joy-placement-03.jpg",
+            "width": 1280,
+            "height": 960,
+            "alt": "Close up of the bus ad with the woman in a striped dress",
+            "pdfPage": 24
+          },
+          {
+            "src": "campaigns/wet-n-joy/placements/wet-n-joy-placement-04.jpg",
+            "width": 320,
+            "height": 698,
+            "alt": "Close up of the bus ad with the cheering man",
+            "pdfPage": 24
+          }
+        ],
+        "video": [
+          {
+            "src": "campaigns/wet-n-joy/video/wet-n-joy-video-01.jpg",
+            "width": 320,
+            "height": 180,
+            "alt": "Video still: woman by the wave pool with rides behind",
+            "pdfPage": 23,
+            "placeholder": true
+          },
+          {
+            "src": "campaigns/wet-n-joy/video/wet-n-joy-video-02.jpg",
+            "width": 320,
+            "height": 180,
+            "alt": "Video still: couple laughing on a ride",
+            "pdfPage": 23,
+            "placeholder": true
+          }
+        ],
+        "bts": [
+          {
+            "src": "campaigns/wet-n-joy/bts/wet-n-joy-bts-01.jpg",
+            "width": 686,
+            "height": 1280,
+            "alt": "Talent dancing in a studio during the shoot",
+            "pdfPage": 24
+          },
+          {
+            "src": "campaigns/wet-n-joy/bts/wet-n-joy-bts-02.jpg",
+            "width": 544,
+            "height": 1152,
+            "alt": "Crew filming talent in the park",
+            "pdfPage": 24
+          }
+        ]
+      },
+      "coverImage": "campaigns/wet-n-joy/final/wet-n-joy-final-01.jpg",
+      "missing": [
+        "real video files or links for 2 video thumbnail(s); thumbnails are placeholders",
+        "image of placement: Digital platforms and social media reels (named in PDF text only)"
+      ],
+      "short": false
+    },
+    {
+      "slug": "big-mishra",
+      "published": false,
+      "client": "Big Mishra",
+      "category": "Packaging & Festive Campaign",
+      "pdfPages": [
+        15
+      ],
+      "summary": "Premium product visuals of traditional sweets for packaging and festive campaigns. The photographs were printed on the product boxes.",
+      "objective": "Create premium product visuals for packaging and festive campaigns that reflect tradition and quality.",
+      "approach": "Clean, detail focused compositions highlighting texture, ingredients, and presentation while maintaining a refined and celebratory tone.",
+      "execution": "",
+      "placements": [
+        {
+          "label": "Packaging",
+          "evidence": "image",
+          "images": [
+            "campaigns/big-mishra/placements/big-mishra-placement-01.jpg"
+          ]
+        }
+      ],
+      "images": {
+        "final": [
+          {
+            "src": "campaigns/big-mishra/final/big-mishra-final-01.jpg",
+            "width": 2048,
+            "height": 1365,
+            "alt": "Kaju katli with cashews on a plate",
+            "pdfPage": 15
+          },
+          {
+            "src": "campaigns/big-mishra/final/big-mishra-final-02.jpg",
+            "width": 2048,
+            "height": 1365,
+            "alt": "Mysore pak with nuts on a blue plate",
+            "pdfPage": 15
+          },
+          {
+            "src": "campaigns/big-mishra/final/big-mishra-final-03.jpg",
+            "width": 2048,
+            "height": 1365,
+            "alt": "Ghee mysore pak on a banana leaf",
+            "pdfPage": 15
+          },
+          {
+            "src": "campaigns/big-mishra/final/big-mishra-final-04.jpg",
+            "width": 2048,
+            "height": 1365,
+            "alt": "Assorted sweets arranged in a grid",
+            "pdfPage": 15
+          }
+        ],
+        "placements": [
+          {
+            "src": "campaigns/big-mishra/placements/big-mishra-placement-01.jpg",
+            "width": 1536,
+            "height": 2048,
+            "alt": "Big Mishra Ghee Mysore Pak and Kaju Katli boxes",
+            "pdfPage": 15
+          }
+        ],
+        "video": [],
+        "bts": []
+      },
+      "coverImage": "campaigns/big-mishra/final/big-mishra-final-01.jpg",
+      "missing": [
+        "execution text (not in PDF)"
+      ],
+      "short": true
+    }
+  ]
+}

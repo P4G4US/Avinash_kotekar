@@ -1,12 +1,12 @@
 "use client";
 
 import { sitePath } from "@/lib/site-path";
+import { CampaignShowcase } from "@/components/campaigns/campaign-showcase";
 
 import {
   useEffect,
   useRef,
   useState,
-  type CSSProperties,
   type ReactNode,
 } from "react";
 import { archiveSections, type ArchiveSection } from "@/lib/portfolio-archive";
@@ -113,33 +113,6 @@ type Photograph = (typeof photographs)[number];
 const galleryTop = photographs;
 const galleryBottom = [...photographs].reverse();
 
-const campaigns = [
-  {
-    ...photographs[15], title: "Multi Intel",
-    purpose: "Show that a child's abilities extend across academics, sport, music, dance and other disciplines.",
-    outcome: "A series of finished campaign visuals presenting students in different roles, created for Dhruv Global School's wider education campaign across outdoor and institutional media.",
-    images: [photographs[15].src, sitePath("/portfolio/campaigns/multi-intel/music.webp"), sitePath("/portfolio/campaigns/multi-intel/running.webp"), sitePath("/portfolio/campaigns/multi-intel/yoga.webp")],
-  },
-  {
-    ...photographs[16], title: "Beyond Classroom",
-    purpose: "Communicate education beyond conventional academics through imagination, exploration and holistic development.",
-    outcome: "A campaign image and a collection of short films depicting children learning and exploring beyond the classroom, developed as part of the Dhruv Global School campaign.",
-    images: [photographs[16].src],
-  },
-  {
-    ...photographs[17], title: "M2BB",
-    purpose: "Build a visual series around people, books and the natural world.",
-    outcome: "Eight finished compositions, including portraits and scenes featuring the sea, trees and earth imagery.",
-    images: [photographs[17].src, sitePath("/portfolio/campaigns/m2bb/sea.webp"), sitePath("/portfolio/campaigns/m2bb/tree.webp"), sitePath("/portfolio/campaigns/m2bb/globe.webp"), sitePath("/portfolio/campaigns/m2bb/book.webp"), sitePath("/portfolio/campaigns/m2bb/portrait.webp"), sitePath("/portfolio/campaigns/m2bb/barren.webp"), sitePath("/portfolio/campaigns/m2bb/hand-earth.webp")],
-  },
-  {
-    ...photographs[18], title: "Sunset",
-    purpose: "Explore warm evening light and silhouetted figures through a connected photographic series.",
-    outcome: "Eight selected photographs form a consistent sunset-led visual story.",
-    images: [photographs[18].src, sitePath("/portfolio/campaigns/sunset/mg-7717.webp"), sitePath("/portfolio/campaigns/sunset/mg-7674.webp"), sitePath("/portfolio/campaigns/sunset/mg-7649.webp"), sitePath("/portfolio/campaigns/sunset/2.webp"), sitePath("/portfolio/campaigns/sunset/3.webp"), sitePath("/portfolio/campaigns/sunset/4.webp"), sitePath("/portfolio/campaigns/sunset/6.webp")],
-  },
-];
-
 // Every photo and film from the Drive folders, grouped by section (see lib/portfolio-archive.ts).
 const archivePhotos: Photograph[] = archiveSections.flatMap((section) =>
   section.images.map((image) => ({
@@ -163,6 +136,7 @@ const navItems = ["About", "Clients", "Campaign", "Thoughts", "Sale", "Testimoni
 
 const socialLinks = [
   { label: "Instagram", href: "https://www.instagram.com/avinashkotekar/" },
+  { label: "LinkedIn", href: "https://www.linkedin.com/in/avinashkotekarphotography/" },
 ] as const;
 
 const thoughts = [
@@ -237,15 +211,15 @@ function Logo() {
   return <img className="brand-logo" src={logo} alt="Avinash Kotekar" />;
 }
 
-function SocialIcon() {
+function SocialIcon({ label }: { label: (typeof socialLinks)[number]["label"] }) {
   const common = { width: 16, height: 16, viewBox: "0 0 24 24", fill: "none", stroke: "currentColor", strokeWidth: 1.55, strokeLinecap: "round" as const, strokeLinejoin: "round" as const, "aria-hidden": true };
+  if (label === "LinkedIn") {
+    return <svg {...common}><rect x="3" y="3" width="18" height="18" rx="3" /><path d="M8 10.5V16.5" /><circle cx="8" cy="7.6" r=".9" fill="currentColor" stroke="none" /><path d="M11.5 16.5V10.5" /><path d="M11.5 13.2c0-1.6 1-2.7 2.4-2.7s2.1 1 2.1 2.6v3.4" /></svg>;
+  }
   return <svg {...common}><rect x="3" y="3" width="18" height="18" rx="5" /><circle cx="12" cy="12" r="4.1" /><circle cx="17.4" cy="6.7" r=".85" fill="currentColor" stroke="none" /></svg>;
 }
 
 export default function Home() {
-  const [activeCampaign, setActiveCampaign] = useState(2);
-  const [openCampaignIndex, setOpenCampaignIndex] = useState<number | null>(null);
-  const [campaignImageIndex, setCampaignImageIndex] = useState<number | null>(null);
   const [activeCategory, setActiveCategory] = useState<Category>("All");
   const [categoryView, setCategoryView] = useState<Category | null>(null);
   const [featuredPhoto, setFeaturedPhoto] = useState<Photograph | null>(null);
@@ -325,33 +299,6 @@ export default function Home() {
     };
   }, [categoryView, lightboxPhoto]);
 
-  const moveCampaign = (direction: number) => {
-    setActiveCampaign((current) =>
-      (current + direction + campaigns.length) % campaigns.length,
-    );
-  };
-
-  useEffect(() => {
-    if (openCampaignIndex === null) return;
-    const previousOverflow = document.body.style.overflow;
-    document.body.style.overflow = "hidden";
-    const onKeyDown = (event: KeyboardEvent) => {
-      if (event.key === "Escape") {
-        if (campaignImageIndex !== null) setCampaignImageIndex(null);
-        else setOpenCampaignIndex(null);
-      }
-      if (campaignImageIndex !== null && (event.key === "ArrowLeft" || event.key === "ArrowRight")) {
-        const count = campaigns[openCampaignIndex].images.length;
-        setCampaignImageIndex((campaignImageIndex + (event.key === "ArrowLeft" ? -1 : 1) + count) % count);
-      }
-    };
-    window.addEventListener("keydown", onKeyDown);
-    return () => {
-      document.body.style.overflow = previousOverflow;
-      window.removeEventListener("keydown", onKeyDown);
-    };
-  }, [openCampaignIndex, campaignImageIndex]);
-
   return (
     <main>
       <div className="ambient-haze" aria-hidden="true" />
@@ -370,7 +317,7 @@ export default function Home() {
         <div className="desktop-socials" aria-label="Social media">
           {socialLinks.map((social) => (
             <a className="social-icon-link" key={social.label} href={social.href} target="_blank" rel="noreferrer" aria-label={social.label} title={social.label}>
-              <SocialIcon />
+              <SocialIcon label={social.label} />
             </a>
           ))}
         </div>
@@ -398,7 +345,7 @@ export default function Home() {
             <div className="mobile-socials" aria-label="Social media">
               {socialLinks.map((social) => (
                 <a className="social-icon-link" key={social.label} href={social.href} target="_blank" rel="noreferrer" aria-label={social.label} title={social.label}>
-                  <SocialIcon />
+                  <SocialIcon label={social.label} />
                 </a>
               ))}
             </div>
@@ -562,98 +509,8 @@ export default function Home() {
           <p>Drag your attention through the frame. Each campaign is shaped as a visual world—not a collection of isolated images.</p>
         </div>
 
-        <div className="campaign-stage">
-          <div className="campaign-stack" aria-live="polite">
-            {campaigns.map((campaign, index) => {
-              let offset = index - activeCampaign;
-              if (offset > Math.floor(campaigns.length / 2)) offset -= campaigns.length;
-              if (offset < -Math.floor(campaigns.length / 2)) offset += campaigns.length;
-              const style = {
-                "--offset": offset,
-                "--abs-offset": Math.abs(offset),
-                zIndex: campaigns.length - Math.abs(offset),
-              } as CSSProperties;
-
-              return (
-                <button
-                  className={`campaign-card ${offset === 0 ? "is-active" : ""} ${Math.abs(offset) > 1 ? "is-far" : ""}`}
-                  tabIndex={Math.abs(offset) > 1 ? -1 : undefined}
-                  key={campaign.title}
-                  onClick={() => { setActiveCampaign(index); setOpenCampaignIndex(index); }}
-                  style={style}
-                  type="button"
-                  aria-label={`Open ${campaign.title} campaign`}
-                  aria-current={offset === 0 ? "true" : undefined}
-                >
-                  <img src={campaign.src} alt={campaign.alt} />
-                  <span className="campaign-card-shade" />
-                  <span className="campaign-card-copy">
-                    <span>{campaign.label}</span>
-                    <strong>{campaign.title}</strong>
-                  </span>
-                </button>
-              );
-            })}
-          </div>
-
-          <div className="campaign-controls">
-            <button type="button" onClick={() => moveCampaign(-1)} aria-label="Previous campaign">←</button>
-            <div className="campaign-dots" role="tablist" aria-label="Choose campaign">
-              {campaigns.map((campaign, index) => (
-                <button
-                  key={campaign.title}
-                  className={index === activeCampaign ? "active" : ""}
-                  onClick={() => { setActiveCampaign(index); setOpenCampaignIndex(index); }}
-                  type="button"
-                  role="tab"
-                  aria-label={`Open ${campaign.title} campaign`}
-                  aria-selected={index === activeCampaign}
-                />
-              ))}
-            </div>
-            <button type="button" onClick={() => moveCampaign(1)} aria-label="Next campaign">→</button>
-          </div>
-        </div>
+        <CampaignShowcase />
       </RevealSection>
-
-      {openCampaignIndex !== null && (() => {
-        const campaign = campaigns[openCampaignIndex];
-        return (
-          <div className="category-view campaign-detail" role="dialog" aria-modal="true" aria-labelledby="campaign-detail-title">
-            <button className="category-view-backdrop" type="button" aria-label="Close campaign" onClick={() => { setCampaignImageIndex(null); setOpenCampaignIndex(null); }} />
-            <div className="category-view-panel campaign-detail-panel">
-              <div className="category-view-header">
-                <div>
-                  <p className="eyebrow">Campaign archive · {campaign.images.length} images</p>
-                  <h2 id="campaign-detail-title">{campaign.title}<em>.</em></h2>
-                </div>
-                <button className="close-button" type="button" onClick={() => { setCampaignImageIndex(null); setOpenCampaignIndex(null); }} aria-label="Close campaign"><span aria-hidden="true">×</span></button>
-              </div>
-              <div className="campaign-detail-story">
-                <div><h3>Purpose</h3><p>{campaign.purpose}</p></div>
-                <div><h3>Outcome</h3><p>{campaign.outcome}</p></div>
-              </div>
-              <div className="campaign-detail-grid">
-                {campaign.images.map((src, index) => (
-                  <button key={src} type="button" onClick={() => setCampaignImageIndex(index)} aria-label={`View ${campaign.title} image ${index + 1} full size`}>
-                    <img src={src} alt={`${campaign.title} campaign image ${index + 1}`} />
-                  </button>
-                ))}
-              </div>
-            </div>
-            {campaignImageIndex !== null && (
-              <div className="photo-lightbox" role="dialog" aria-modal="true" aria-label={`${campaign.title} full size image`}>
-                <button className="photo-lightbox-backdrop" type="button" onClick={() => setCampaignImageIndex(null)} aria-label="Close full size image" />
-                <button className="photo-lightbox-close" type="button" onClick={() => setCampaignImageIndex(null)} aria-label="Close full size image">×</button>
-                {campaign.images.length > 1 && <button className="photo-lightbox-arrow photo-lightbox-prev" type="button" onClick={() => setCampaignImageIndex((campaignImageIndex - 1 + campaign.images.length) % campaign.images.length)} aria-label="Previous image">←</button>}
-                <img src={campaign.images[campaignImageIndex]} alt={`${campaign.title} campaign image ${campaignImageIndex + 1}`} />
-                {campaign.images.length > 1 && <button className="photo-lightbox-arrow photo-lightbox-next" type="button" onClick={() => setCampaignImageIndex((campaignImageIndex + 1) % campaign.images.length)} aria-label="Next image">→</button>}
-                <p>{campaign.title} · {campaignImageIndex + 1} / {campaign.images.length}</p>
-              </div>
-            )}
-          </div>
-        );
-      })()}
 
       <RevealSection className="thoughts-section" id="thoughts" labelledBy="thoughts-title">
         <div className="wide-heading">
@@ -810,7 +667,7 @@ export default function Home() {
           <div className="footer-socials" aria-label="Social media">
             {socialLinks.map((social) => (
               <a className="social-icon-link" key={social.label} href={social.href} target="_blank" rel="noreferrer" aria-label={social.label} title={social.label}>
-                <SocialIcon />
+                <SocialIcon label={social.label} />
               </a>
             ))}
           </div>
